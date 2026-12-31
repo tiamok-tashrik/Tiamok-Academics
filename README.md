@@ -22,9 +22,13 @@ TIAMOK ACADEMICS is a browser-based study and academic planning workspace from *
 - **Command palette:** use `Ctrl/Cmd + K` or `/` to navigate and find items.
 - **Installable PWA:** offline-capable app shell and home-screen shortcuts.
 
+## Source availability
+
+The repository currently contains the project documentation and license. The application source bundle (`index.html`, `sw.js`, `manifest.webmanifest`, and `icon.svg`) is being added separately; until those files appear in the repository, use the downloadable source package supplied by the maintainer. The live website is available at the link above.
+
 ## Getting started
 
-No package manager, build process, server, or external API is required for the static app.
+Once the application files are present, no package manager, build process, server, or external API is required for the static app.
 
 1. Clone or download this repository.
 2. Open `index.html` in a modern browser, or serve the folder from a static web server.
